@@ -1,0 +1,137 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="B9F9A984-4BF6-3100-2BA9-F07B60B5454D" name="ALQUILER">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-07-28 04:57:02 UTC</createdTime>
+<generatorID>8F7D2D06-8443-C3E9-32FC-52CABDDBA132</generatorID>
+<ownerDesignName>examen</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Int" id="DDC9FC62-4DD2-EBBF-E15B-B34D6F053575">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-07-28 04:57:02 UTC</createdTime>
+<generatorID>42808FAF-46C6-C602-A2F9-C3FD64C0EC26</generatorID>
+<ownerDesignName>examen</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Fec_alq" id="04892A02-A2F2-D6C9-BC75-79397A19E900">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-07-28 04:57:02 UTC</createdTime>
+<generatorID>E4673198-EAAA-0813-2547-76005962C537</generatorID>
+<ownerDesignName>examen</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Fec_ven" id="D59C07F6-850B-4C7E-16A3-1B27850B4743">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-07-28 04:57:02 UTC</createdTime>
+<generatorID>0DE0EFD7-7E48-3768-0981-1D8B01DE5C93</generatorID>
+<ownerDesignName>examen</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="mon" id="5449516D-8176-4282-B31F-9C1DAD73CC4C">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-07-28 04:57:02 UTC</createdTime>
+<generatorID>6EBA59E8-87D6-87B1-01A9-5744EABFE2E4</generatorID>
+<ownerDesignName>examen</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT026</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,2,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="est" id="84893A62-21B9-96A5-F903-D86BAE9B1090">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-07-28 04:57:02 UTC</createdTime>
+<generatorID>B04C5DEE-3B4A-9915-A3DB-E96068D0A42F</generatorID>
+<ownerDesignName>examen</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT049</logicalDatatype>
+<dataTypePrecision>9</dataTypePrecision>
+<ownDataTypeParameters>,9,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="USUARIOS_Id" id="56B74F46-09A4-D902-266C-3DCB053F0A9D">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-07-28 04:57:02 UTC</createdTime>
+<generatorID>285F081B-8047-8282-6479-EF81A27FBB7D</generatorID>
+<ownerDesignName>examen</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="FA750325-80B6-5CC1-B2D1-7269C144E838" referredColumn="0DDECA1B-4C5F-581A-654E-1797348CC814"/>
+</associations>
+</Column>
+<Column name="PELICULAS_cod" id="F7763C9F-9CAF-3A1B-79E6-AAE25F63D108">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-07-28 04:57:02 UTC</createdTime>
+<generatorID>51D592F7-C732-815A-B2AD-50371BC78EF7</generatorID>
+<ownerDesignName>examen</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="218334C1-92F2-06FB-94BD-E6E72600A6EF" referredColumn="2E49D1CE-0615-0E8F-132B-01E3AC7653B1"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="6D4B56BD-B080-B395-F844-3B77EE9BC391" name="ALQUILER_PK">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-07-28 04:57:02 UTC</createdTime>
+<generatorID>62DD6B03-B546-3F81-CA61-34E9E05B7C4F</generatorID>
+<ownerDesignName>examen</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="DDC9FC62-4DD2-EBBF-E15B-B34D6F053575"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="A7E2FE62-662F-2BB0-2AF3-761B7CF5EE6E" name="ALQUILER_USUARIOS_FK">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-07-28 04:57:02 UTC</createdTime>
+<generatorID>1B2D008D-FDF9-A4AD-4780-0082AD7E1949</generatorID>
+<ownerDesignName>examen</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="56B74F46-09A4-D902-266C-3DCB053F0A9D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="D00E45FD-28AC-FC40-C643-AE3CEF1441D0" name="ALQUILER_PELICULAS_FK">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-07-28 04:57:03 UTC</createdTime>
+<generatorID>12C5757B-EA30-0F52-43F5-91717178F9DF</generatorID>
+<ownerDesignName>examen</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F7763C9F-9CAF-3A1B-79E6-AAE25F63D108"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

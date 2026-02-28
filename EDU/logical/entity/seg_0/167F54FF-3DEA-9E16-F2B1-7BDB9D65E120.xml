@@ -1,0 +1,84 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="167F54FF-3DEA-9E16-F2B1-7BDB9D65E120" name="CURSO">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-08-01 22:18:25 UTC</createdTime>
+<ownerDesignName>EDU</ownerDesignName>
+<engineerTo>
+<item key="57EADAC9-8890-7939-A00C-9908DD79809A" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="cod|_curso" id="716F93E2-BC40-144D-D2F8-A844BCAB5685">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-08-01 22:19:58 UTC</createdTime>
+<ownerDesignName>EDU</ownerDesignName>
+<engineerTo>
+<item key="57EADAC9-8890-7939-A00C-9908DD79809A" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="semestre" id="BBF80CD2-AEC9-B750-E8C3-4FD67845264D">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-08-01 22:20:18 UTC</createdTime>
+<ownerDesignName>EDU</ownerDesignName>
+<engineerTo>
+<item key="57EADAC9-8890-7939-A00C-9908DD79809A" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="semestre_1" id="773ABFCE-2F5E-6F72-3AF7-8B07B63F7162">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-08-01 22:18:48 UTC</createdTime>
+<ownerDesignName>EDU</ownerDesignName>
+<engineerTo>
+<item key="57EADAC9-8890-7939-A00C-9908DD79809A" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="cod_docente" id="651684E6-6F14-0BE5-60C1-445D141A18BD">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-08-01 22:41:52 UTC</createdTime>
+<generatorID>345DEA65-4E14-6BD0-7A84-9C15BCB08FAF</generatorID>
+<ownerDesignName>EDU</ownerDesignName>
+<engineerTo>
+<item key="57EADAC9-8890-7939-A00C-9908DD79809A" value="true"/>
+</engineerTo>
+<referedAttribute>EABE23D3-7F26-4147-70C9-460A80900B1C</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="CE354373-C022-7A89-4AB6-8B74CB27F497" name="CURSO PK">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-08-01 22:20:14 UTC</createdTime>
+<ownerDesignName>EDU</ownerDesignName>
+<engineerTo>
+<item key="57EADAC9-8890-7939-A00C-9908DD79809A" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>716F93E2-BC40-144D-D2F8-A844BCAB5685</attributeRef>
+<attributeRef>651684E6-6F14-0BE5-60C1-445D141A18BD</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

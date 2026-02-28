@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?><project name="TechEdu" company="" webLink="http://" view-date="2026-04-29" view-index="0" gantt-divider-location="247" resource-divider-location="300" version="3.3.3316" locale="es_ES">
+    <description><![CDATA[La empresa TechEdu desarrollará una plataforma web para la gestión académica de instituciones educativas, que permita administrar estudiantes, docentes y calificaciones. El proyecto se planifica para ejecutarse en 16 semanas, con el siguiente equipo de trabajo:
+
+- Líder de proyecto
+- 2 Desarrolladores backend
+- 1 Desarrollador frontend
+- 1 Diseñador UX/UI
+- 1 Tester o QA
+]]></description>
+    <view zooming-state="default:2" id="gantt-chart">
+        <field id="tpd2" name="Alertas" width="-1" order="0"/>
+        <field id="tpd3" name="Nombre" width="77" order="0"/>
+        <field id="tpd14" name="Nueva tarea" width="20" order="1"/>
+        <field id="tpd4" name="Fecha de inicio" width="32" order="1"/>
+        <field id="tpd5" name="Fecha de fin" width="32" order="2"/>
+        <field id="tpd9" name="Antecesores" width="66" order="3"/>
+        <field id="tpd1" name="Prioridad" width="20" order="4"/>
+        <field id="tpd13" name="Recursos" width="20" order="5"/>
+        <field id="tpd15" name="Notas" width="20" order="5"/>
+        <option id="filter.completedTasks" value="false"/>
+        <option id="filter.dueTodayTasks" value="false"/>
+        <option id="filter.overdueTasks" value="false"/>
+        <option id="filter.inProgressTodayTasks" value="false"/>
+    </view>
+    <view id="resource-table">
+        <field id="0" name="Nombre" width="210" order="0"/>
+        <field id="1" name="Función" width="86" order="1"/>
+    </view>
+    <!-- -->
+    <calendars>
+        <day-types>
+            <day-type id="0"/>
+            <day-type id="1"/>
+            <default-week id="1" name="default" sun="1" mon="0" tue="0" wed="0" thu="0" fri="0" sat="1"/>
+            <only-show-weekends value="false"/>
+            <overriden-day-types/>
+            <days/>
+        </day-types>
+    </calendars>
+    <tasks empty-milestones="true">
+        <taskproperties>
+            <taskproperty id="tpd0" name="type" type="default" valuetype="icon"/>
+            <taskproperty id="tpd1" name="priority" type="default" valuetype="icon"/>
+            <taskproperty id="tpd2" name="info" type="default" valuetype="icon"/>
+            <taskproperty id="tpd3" name="name" type="default" valuetype="text"/>
+            <taskproperty id="tpd4" name="begindate" type="default" valuetype="date"/>
+            <taskproperty id="tpd5" name="enddate" type="default" valuetype="date"/>
+            <taskproperty id="tpd6" name="duration" type="default" valuetype="int"/>
+            <taskproperty id="tpd7" name="completion" type="default" valuetype="int"/>
+            <taskproperty id="tpd8" name="coordinator" type="default" valuetype="text"/>
+            <taskproperty id="tpd9" name="predecessorsr" type="default" valuetype="text"/>
+        </taskproperties>
+        <task id="0" uid="9cab6b6e907644d3916f10aed9ed3a46" name="Inicio y planificación" meeting="false" start="2026-04-13" duration="11" complete="0" expand="true">
+            <depend id="1" type="2" difference="0" hardness="Strong"/>
+            <depend id="2" type="2" difference="0" hardness="Strong"/>
+            <depend id="3" type="2" difference="0" hardness="Strong"/>
+        </task>
+        <task id="1" uid="e0273f35c37b4888bb1c846256cad9df" name="Reunión inicial con el cliente" meeting="false" start="2026-04-28" duration="1" complete="0" expand="true">
+            <depend id="2" type="2" difference="0" hardness="Strong"/>
+        </task>
+        <task id="2" uid="06d140ea650547779ffea862807973d6" name="Definición de alcance y objetivos" meeting="false" start="2026-04-29" duration="5" complete="0" expand="true"/>
+        <task id="3" uid="3fea8d25b4964c95b2d9a732660bacef" name="Identificación de requerimientos" meeting="true" start="2026-04-28" duration="0" complete="0" expand="true"/>
+        <task id="4" uid="a677885add0947598ff6dc3260331bab" name="Asignación de roles y cronograma" meeting="false" start="2026-05-01" duration="3" complete="0" expand="true"/>
+        <task id="5" uid="e5ca4ec56841428bbc32ebca560ff820" name="Análisis y diseño" meeting="false" start="2026-05-07" duration="4" complete="0" expand="true"/>
+        <task id="6" uid="818b195bf6aa43479fd29e2148256fa5" name="Diseño de arquitectura del sistema" meeting="false" start="2026-04-13" duration="1" complete="0" expand="true"/>
+    </tasks>
+    <resources>
+        <resource id="0" name="Juan Gonzales" function="Default:1" contacts="Juangiz@gmail.com" phone="0987435698">
+            <rate name="standard" value="60"/>
+        </resource>
+        <resource id="1" name="computador" function="Default:0" contacts="" phone=""/>
+        <resource id="2" name="Luis PONCE" function="Default:0" contacts="Luiso@gmail.com" phone="0987636534">
+            <rate name="standard" value="50"/>
+        </resource>
+        <resource id="3" name="Laura Mich" function="Default:0" contacts="Laumi12@gmail.com" phone="0987436732"/>
+        <resource id="4" name="Eliot Segura" function="Default:0" contacts="EliotSegr" phone="0987654321">
+            <rate name="standard" value="100"/>
+        </resource>
+        <resource id="5" name="Camilo Perea" function="Default:0" contacts="CamiloPere@gmail" phone="0987326578">
+            <rate name="standard" value="80"/>
+        </resource>
+        <resource id="6" name="Soila Baenz" function="Default:0" contacts="SoilFre@gmail.com" phone="09875654367">
+            <rate name="standard" value="60"/>
+        </resource>
+    </resources>
+    <allocations>
+        <allocation task-id="0" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="1" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="0" resource-id="1" function="Default:0" responsible="false" load="1.0"/>
+        <allocation task-id="1" resource-id="1" function="Default:0" responsible="false" load="100.0"/>
+        <allocation task-id="2" resource-id="1" function="Default:0" responsible="false" load="100.0"/>
+        <allocation task-id="1" resource-id="2" function="Default:0" responsible="false" load="100.0"/>
+        <allocation task-id="2" resource-id="2" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="2" resource-id="3" function="Default:0" responsible="false" load="100.0"/>
+        <allocation task-id="3" resource-id="4" function="Default:0" responsible="false" load="100.0"/>
+        <allocation task-id="3" resource-id="5" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="6" resource-id="6" function="Default:0" responsible="false" load="100.0"/>
+    </allocations>
+    <vacations/>
+    <previous/>
+    <roles roleset-name="Default"/>
+</project>

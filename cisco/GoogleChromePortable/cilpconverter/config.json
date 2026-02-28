@@ -1,0 +1,12 @@
+{
+  "version": "1.0.0",
+  "downloadaccelerator": true,
+  "preferredquality": "480",
+  "showformats": {
+    "webm": false,
+    "mp4": false,
+    "flv": false,
+    "3gp": true
+  },
+  "directory": "C:\\Users\\Administrador\\ClipConverter\\"
+}

@@ -1,0 +1,175 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="A5E45CB6-1016-A677-607E-3ECBF5C7B347" name="EVALUACION">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-08-01 22:45:53 UTC</createdTime>
+<generatorID>C5973E53-4F27-A208-337E-CB289CFFE253</generatorID>
+<ownerDesignName>EDU</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_evaluacion" id="327D3575-6908-E859-3A9B-CE55589F50AC">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-08-01 22:45:53 UTC</createdTime>
+<generatorID>4270D0F9-1A0B-C458-9912-178F0778E07E</generatorID>
+<ownerDesignName>EDU</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha" id="4BB7E7A6-75C8-AAF9-5DB5-9CA29C0A8B73">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-08-01 22:45:53 UTC</createdTime>
+<generatorID>3C632D99-C603-96FA-FA44-3FC619FBCB18</generatorID>
+<ownerDesignName>EDU</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="curso" id="E367F7D2-7867-D635-7229-8D6DFDEA08F5">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-08-01 22:45:53 UTC</createdTime>
+<generatorID>D7798B0D-864C-AAB8-9860-AF0F6491AD6D</generatorID>
+<ownerDesignName>EDU</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>4 CHAR</dataTypeSize>
+<ownDataTypeParameters>4 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="comunicacion" id="04A7ECCD-BDCF-C76E-BBFF-1F1F5CEA0BF1">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-08-01 22:45:53 UTC</createdTime>
+<generatorID>B4146E62-A9E4-FCD3-5899-2B16A2273AEB</generatorID>
+<ownerDesignName>EDU</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="puntualidad" id="AD2FA9E9-F3AA-26B7-C67B-476CB6388C03">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-08-01 22:45:53 UTC</createdTime>
+<generatorID>BC75BCC4-5D11-5F3D-AA46-681F1B4B0301</generatorID>
+<ownerDesignName>EDU</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="dominio_del_tema" id="FCDDBEF2-F056-EC66-FE5A-C26AD28C42A4">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-08-01 22:45:53 UTC</createdTime>
+<generatorID>687A9828-DA5A-D9BC-3EBD-12226FEC211E</generatorID>
+<ownerDesignName>EDU</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="observaciones" id="69676857-E8A0-2F38-1068-39DC02422C4C">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-08-01 22:45:53 UTC</createdTime>
+<generatorID>754D2DA0-3838-3CDA-BE06-58D1FA765D1C</generatorID>
+<ownerDesignName>EDU</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>400 CHAR</dataTypeSize>
+<ownDataTypeParameters>400 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="CURSO_cod|_curso" id="303C6A8C-09B8-B656-F131-8555455DDCC8">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-08-01 22:45:53 UTC</createdTime>
+<generatorID>1CC3493E-4DDF-A089-CB23-A7F3C2B6033C</generatorID>
+<ownerDesignName>EDU</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="CE9DA1BC-FD91-DC3E-7CC3-3D201AB2D1CE" referredColumn="944B8812-4AC2-474A-E3E9-E19AA6508225"/>
+</associations>
+</Column>
+<Column name="CURSO_cod_docente" id="4A216933-9D6E-81B2-E73F-EC91E4D5C2FE">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-08-01 22:45:53 UTC</createdTime>
+<generatorID>8A0CB8FB-161A-6698-1D47-B146DAF842CD</generatorID>
+<ownerDesignName>EDU</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="CE9DA1BC-FD91-DC3E-7CC3-3D201AB2D1CE" referredColumn="7CE0A58E-E70B-BBA7-FAAC-BF22ADEC169D"/>
+</associations>
+</Column>
+<Column name="ESTUDIANTE_id_matricula" id="653F8293-2BB4-BB14-8BAE-4FAB857745DD">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-08-01 22:45:53 UTC</createdTime>
+<generatorID>1A5BB61B-5602-23EA-5E85-6906BF308081</generatorID>
+<ownerDesignName>EDU</ownerDesignName>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="9EE99578-C8CB-FADE-85D3-33285E1A4AA4" referredColumn="817B0EF1-C21B-BCCA-2533-ED483EF2FF23"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="6835998F-F9D8-8DFB-D87D-1EEB49367F7D" name="EVALUACION_PK">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-08-01 22:45:53 UTC</createdTime>
+<generatorID>0D32586B-9054-9FF2-AC09-68FEC9D3D1AD</generatorID>
+<ownerDesignName>EDU</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="327D3575-6908-E859-3A9B-CE55589F50AC"/>
+<colUsage columnID="303C6A8C-09B8-B656-F131-8555455DDCC8"/>
+<colUsage columnID="4A216933-9D6E-81B2-E73F-EC91E4D5C2FE"/>
+<colUsage columnID="653F8293-2BB4-BB14-8BAE-4FAB857745DD"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="E2C8E373-8541-67DE-9418-4D26360B1858" name="EVALUACION_CURSO_FK">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-08-01 22:45:53 UTC</createdTime>
+<generatorID>495B7D87-D657-73DD-1EC3-DD4903B67C81</generatorID>
+<ownerDesignName>EDU</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="303C6A8C-09B8-B656-F131-8555455DDCC8"/>
+<colUsage columnID="4A216933-9D6E-81B2-E73F-EC91E4D5C2FE"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="E55BB169-B6D7-8776-0DB0-E700721A5902" name="EVALUACION_ESTUDIANTE_FK">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-08-01 22:45:53 UTC</createdTime>
+<generatorID>139D2C6F-99C6-5A30-AA50-5C748B7B82DE</generatorID>
+<ownerDesignName>EDU</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="653F8293-2BB4-BB14-8BAE-4FAB857745DD"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

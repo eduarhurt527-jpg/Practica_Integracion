@@ -1,0 +1,86 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="E91B1E0B-88F9-10A9-6BB6-DDC090E8C796" name="CURSO">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-08-01 22:45:53 UTC</createdTime>
+<generatorID>167F54FF-3DEA-9E16-F2B1-7BDB9D65E120</generatorID>
+<ownerDesignName>EDU</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="cod|_curso" id="944B8812-4AC2-474A-E3E9-E19AA6508225">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-08-01 22:45:53 UTC</createdTime>
+<generatorID>716F93E2-BC40-144D-D2F8-A844BCAB5685</generatorID>
+<ownerDesignName>EDU</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="semestre" id="2155F77E-E86E-A89A-E808-326A2BAC2705">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-08-01 22:45:53 UTC</createdTime>
+<generatorID>BBF80CD2-AEC9-B750-E8C3-4FD67845264D</generatorID>
+<ownerDesignName>EDU</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="semestre_1" id="6CFBC105-6631-9312-7905-C54998937F72">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-08-01 22:45:53 UTC</createdTime>
+<generatorID>773ABFCE-2F5E-6F72-3AF7-8B07B63F7162</generatorID>
+<ownerDesignName>EDU</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Docente_cod_docente" id="7CE0A58E-E70B-BBA7-FAAC-BF22ADEC169D">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-08-01 22:45:53 UTC</createdTime>
+<generatorID>651684E6-6F14-0BE5-60C1-445D141A18BD</generatorID>
+<ownerDesignName>EDU</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="439BCA80-5E64-79C1-F609-C12FA630E3E0" referredColumn="968747A8-4E1C-ABF7-C16A-C454D2064FFD"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="58A87C44-878F-5217-6EC9-4F13132671E2" name="CURSO_PK">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-08-01 22:45:53 UTC</createdTime>
+<generatorID>CE354373-C022-7A89-4AB6-8B74CB27F497</generatorID>
+<ownerDesignName>EDU</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="944B8812-4AC2-474A-E3E9-E19AA6508225"/>
+<colUsage columnID="7CE0A58E-E70B-BBA7-FAAC-BF22ADEC169D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="F1D23609-185B-43D7-7CDE-580D4110EEC4" name="CURSO_Docente_FK">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-08-01 22:45:53 UTC</createdTime>
+<generatorID>345DEA65-4E14-6BD0-7A84-9C15BCB08FAF</generatorID>
+<ownerDesignName>EDU</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="7CE0A58E-E70B-BBA7-FAAC-BF22ADEC169D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

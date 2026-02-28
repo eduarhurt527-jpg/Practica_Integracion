@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<oracle.dbtools.crest.model.design.logical.LogicalDesign>
+   <object objectType="Entity" objectID="8F7D2D06-8443-C3E9-32FC-52CABDDBA132" name="ALQUILER" seqName="seg_0" propertyClassName="oracle.dbtools.crest.model.design.logical.Entity" propertyParentId="FD452573-26C2-A529-59FF-270D3396DD43" propertySourceId="" propertyTargetId=""/>
+   <object objectType="Entity" objectID="D68079BD-C13F-F873-7005-344238BC1BAC" name="PELICULAS" seqName="seg_0" propertyClassName="oracle.dbtools.crest.model.design.logical.Entity" propertyParentId="FD452573-26C2-A529-59FF-270D3396DD43" propertySourceId="" propertyTargetId=""/>
+   <object objectType="Entity" objectID="04AF1937-3E0B-3756-C356-48970B194CEA" name="USUARIOS" seqName="seg_0" propertyClassName="oracle.dbtools.crest.model.design.logical.Entity" propertyParentId="FD452573-26C2-A529-59FF-270D3396DD43" propertySourceId="" propertyTargetId=""/>
+   <object objectType="Relation" objectID="1B2D008D-FDF9-A4AD-4780-0082AD7E1949" name="Relation_24" seqName="seg_0" propertyClassName="oracle.dbtools.crest.model.design.logical.Relation" propertyParentId="FD452573-26C2-A529-59FF-270D3396DD43" propertySourceId="04AF1937-3E0B-3756-C356-48970B194CEA" propertyTargetId="8F7D2D06-8443-C3E9-32FC-52CABDDBA132"/>
+   <object objectType="Relation" objectID="12C5757B-EA30-0F52-43F5-91717178F9DF" name="Relation_26" seqName="seg_0" propertyClassName="oracle.dbtools.crest.model.design.logical.Relation" propertyParentId="FD452573-26C2-A529-59FF-270D3396DD43" propertySourceId="D68079BD-C13F-F873-7005-344238BC1BAC" propertyTargetId="8F7D2D06-8443-C3E9-32FC-52CABDDBA132"/>
+</oracle.dbtools.crest.model.design.logical.LogicalDesign>

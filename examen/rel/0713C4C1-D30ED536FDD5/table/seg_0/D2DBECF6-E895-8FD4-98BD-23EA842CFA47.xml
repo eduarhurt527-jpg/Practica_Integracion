@@ -1,0 +1,73 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="D2DBECF6-E895-8FD4-98BD-23EA842CFA47" name="PELICULAS">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-07-28 04:57:02 UTC</createdTime>
+<generatorID>D68079BD-C13F-F873-7005-344238BC1BAC</generatorID>
+<ownerDesignName>examen</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="cod" id="2E49D1CE-0615-0E8F-132B-01E3AC7653B1">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-07-28 04:57:02 UTC</createdTime>
+<generatorID>5D6A730F-9FF9-32F4-1A64-4916D0D6AB7E</generatorID>
+<ownerDesignName>examen</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="tit" id="0F02AF6C-2908-4327-35D2-09DABE8B57FE">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-07-28 04:57:02 UTC</createdTime>
+<generatorID>27E90E92-8526-D704-A957-920DECB36964</generatorID>
+<ownerDesignName>examen</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="gen" id="B4ADC5E1-726D-AD19-C500-E76757FA46AA">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-07-28 04:57:02 UTC</createdTime>
+<generatorID>80469FFE-2DF1-740B-6352-1D1CAAF84FEC</generatorID>
+<ownerDesignName>examen</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="año" id="14058175-0EE0-CEE4-B50A-D3547D80998D">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-07-28 04:57:02 UTC</createdTime>
+<generatorID>CF0ED9E7-7D1E-6AC9-EFCB-792F10DA4353</generatorID>
+<ownerDesignName>examen</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="5C1206A9-1C54-2A2C-C1DF-FB54F98F6269" name="PELICULAS_PK">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-07-28 04:57:02 UTC</createdTime>
+<generatorID>1EDD7037-4728-909F-0CB8-B50014CD86FE</generatorID>
+<ownerDesignName>examen</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="2E49D1CE-0615-0E8F-132B-01E3AC7653B1"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

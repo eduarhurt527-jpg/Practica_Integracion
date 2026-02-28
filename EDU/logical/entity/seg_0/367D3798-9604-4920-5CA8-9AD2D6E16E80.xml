@@ -1,0 +1,81 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="367D3798-9604-4920-5CA8-9AD2D6E16E80" name="ESTUDIANTE">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-08-01 22:15:44 UTC</createdTime>
+<ownerDesignName>EDU</ownerDesignName>
+<engineerTo>
+<item key="57EADAC9-8890-7939-A00C-9908DD79809A" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_matricula" id="E03E7BD1-B244-298C-3D5E-7F4D499CC63C">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-08-01 22:36:02 UTC</createdTime>
+<ownerDesignName>EDU</ownerDesignName>
+<engineerTo>
+<item key="57EADAC9-8890-7939-A00C-9908DD79809A" value="true"/>
+</engineerTo>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="NUI_est" id="EE229D42-7089-38CF-AE15-34D0481B9175">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-08-01 22:16:17 UTC</createdTime>
+<ownerDesignName>EDU</ownerDesignName>
+<engineerTo>
+<item key="57EADAC9-8890-7939-A00C-9908DD79809A" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nom_est" id="23657688-57EE-113E-91FA-FFE401009C0C">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-08-01 22:16:46 UTC</createdTime>
+<ownerDesignName>EDU</ownerDesignName>
+<engineerTo>
+<item key="57EADAC9-8890-7939-A00C-9908DD79809A" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ape|llido" id="180A43F5-1847-62F8-9372-A968303714E5">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-08-01 22:17:19 UTC</createdTime>
+<ownerDesignName>EDU</ownerDesignName>
+<engineerTo>
+<item key="57EADAC9-8890-7939-A00C-9908DD79809A" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="072101E0-2EF7-2099-D827-AEB8D4421E12" name="ESTUDIANTE PK">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-08-01 22:16:40 UTC</createdTime>
+<ownerDesignName>EDU</ownerDesignName>
+<engineerTo>
+<item key="57EADAC9-8890-7939-A00C-9908DD79809A" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>E03E7BD1-B244-298C-3D5E-7F4D499CC63C</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

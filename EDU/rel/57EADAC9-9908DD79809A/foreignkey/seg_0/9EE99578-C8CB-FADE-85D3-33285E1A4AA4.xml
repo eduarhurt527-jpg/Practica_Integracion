@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="9EE99578-C8CB-FADE-85D3-33285E1A4AA4" containerWithKeyObject="A5E45CB6-1016-A677-607E-3ECBF5C7B347" localFKIndex="E55BB169-B6D7-8776-0DB0-E700721A5902" name="EVALUACION_ESTUDIANTE_FK">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-08-01 22:45:53 UTC</createdTime>
+<generatorID>139D2C6F-99C6-5A30-AA50-5C748B7B82DE</generatorID>
+<ownerDesignName>EDU</ownerDesignName>
+<referredTableLongName>ESTUDIANTE</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>45148B2A-3887-A6D0-2AED-B2B497E1D4BD</referredTableID>
+<keyObject>6141A42F-11FE-4D7F-57A9-333667D58475</keyObject>
+<referredKeyID>6141A42F-11FE-4D7F-57A9-333667D58475</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_matricula</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

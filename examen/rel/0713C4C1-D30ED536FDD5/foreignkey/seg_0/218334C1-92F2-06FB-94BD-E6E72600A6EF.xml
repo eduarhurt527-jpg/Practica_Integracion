@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="218334C1-92F2-06FB-94BD-E6E72600A6EF" containerWithKeyObject="B9F9A984-4BF6-3100-2BA9-F07B60B5454D" localFKIndex="D00E45FD-28AC-FC40-C643-AE3CEF1441D0" name="ALQUILER_PELICULAS_FK">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-07-28 04:57:03 UTC</createdTime>
+<generatorID>12C5757B-EA30-0F52-43F5-91717178F9DF</generatorID>
+<ownerDesignName>examen</ownerDesignName>
+<referredTableLongName>PELICULAS</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>D2DBECF6-E895-8FD4-98BD-23EA842CFA47</referredTableID>
+<keyObject>5C1206A9-1C54-2A2C-C1DF-FB54F98F6269</keyObject>
+<referredKeyID>5C1206A9-1C54-2A2C-C1DF-FB54F98F6269</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>cod</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

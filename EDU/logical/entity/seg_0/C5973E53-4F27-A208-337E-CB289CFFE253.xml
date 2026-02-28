@@ -1,0 +1,163 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="C5973E53-4F27-A208-337E-CB289CFFE253" name="EVALUACION">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-08-01 22:36:43 UTC</createdTime>
+<ownerDesignName>EDU</ownerDesignName>
+<engineerTo>
+<item key="57EADAC9-8890-7939-A00C-9908DD79809A" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_evaluacion" id="4270D0F9-1A0B-C458-9912-178F0778E07E">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-08-01 22:36:55 UTC</createdTime>
+<ownerDesignName>EDU</ownerDesignName>
+<engineerTo>
+<item key="57EADAC9-8890-7939-A00C-9908DD79809A" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha" id="3C632D99-C603-96FA-FA44-3FC619FBCB18">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-08-01 22:37:27 UTC</createdTime>
+<ownerDesignName>EDU</ownerDesignName>
+<engineerTo>
+<item key="57EADAC9-8890-7939-A00C-9908DD79809A" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="curso" id="D7798B0D-864C-AAB8-9860-AF0F6491AD6D">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-08-01 22:37:53 UTC</createdTime>
+<ownerDesignName>EDU</ownerDesignName>
+<engineerTo>
+<item key="57EADAC9-8890-7939-A00C-9908DD79809A" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>4 CHAR</dataTypeSize>
+<ownDataTypeParameters>4 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="comunicacion" id="B4146E62-A9E4-FCD3-5899-2B16A2273AEB">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-08-01 22:39:43 UTC</createdTime>
+<ownerDesignName>EDU</ownerDesignName>
+<engineerTo>
+<item key="57EADAC9-8890-7939-A00C-9908DD79809A" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="puntualidad" id="BC75BCC4-5D11-5F3D-AA46-681F1B4B0301">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-08-01 22:40:26 UTC</createdTime>
+<ownerDesignName>EDU</ownerDesignName>
+<engineerTo>
+<item key="57EADAC9-8890-7939-A00C-9908DD79809A" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="dominio_del_tema" id="687A9828-DA5A-D9BC-3EBD-12226FEC211E">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-08-01 22:40:42 UTC</createdTime>
+<ownerDesignName>EDU</ownerDesignName>
+<engineerTo>
+<item key="57EADAC9-8890-7939-A00C-9908DD79809A" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="observaciones" id="754D2DA0-3838-3CDA-BE06-58D1FA765D1C">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-08-01 22:41:03 UTC</createdTime>
+<ownerDesignName>EDU</ownerDesignName>
+<engineerTo>
+<item key="57EADAC9-8890-7939-A00C-9908DD79809A" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>400 CHAR</dataTypeSize>
+<ownDataTypeParameters>400 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="cod|_curso" id="1CC3493E-4DDF-A089-CB23-A7F3C2B6033C">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-08-01 22:42:16 UTC</createdTime>
+<generatorID>495B7D87-D657-73DD-1EC3-DD4903B67C81</generatorID>
+<ownerDesignName>EDU</ownerDesignName>
+<engineerTo>
+<item key="57EADAC9-8890-7939-A00C-9908DD79809A" value="true"/>
+</engineerTo>
+<referedAttribute>716F93E2-BC40-144D-D2F8-A844BCAB5685</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="cod_docente" id="8A0CB8FB-161A-6698-1D47-B146DAF842CD">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-08-01 22:42:16 UTC</createdTime>
+<generatorID>495B7D87-D657-73DD-1EC3-DD4903B67C81</generatorID>
+<ownerDesignName>EDU</ownerDesignName>
+<engineerTo>
+<item key="57EADAC9-8890-7939-A00C-9908DD79809A" value="true"/>
+</engineerTo>
+<referedAttribute>651684E6-6F14-0BE5-60C1-445D141A18BD</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_matricula" id="1A5BB61B-5602-23EA-5E85-6906BF308081">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-08-01 22:43:49 UTC</createdTime>
+<generatorID>139D2C6F-99C6-5A30-AA50-5C748B7B82DE</generatorID>
+<ownerDesignName>EDU</ownerDesignName>
+<engineerTo>
+<item key="57EADAC9-8890-7939-A00C-9908DD79809A" value="true"/>
+</engineerTo>
+<referedAttribute>E03E7BD1-B244-298C-3D5E-7F4D499CC63C</referedAttribute>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="0D32586B-9054-9FF2-AC09-68FEC9D3D1AD" name="EVALUACION PK">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-08-01 22:37:23 UTC</createdTime>
+<ownerDesignName>EDU</ownerDesignName>
+<engineerTo>
+<item key="57EADAC9-8890-7939-A00C-9908DD79809A" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>4270D0F9-1A0B-C458-9912-178F0778E07E</attributeRef>
+<attributeRef>1CC3493E-4DDF-A089-CB23-A7F3C2B6033C</attributeRef>
+<attributeRef>8A0CB8FB-161A-6698-1D47-B146DAF842CD</attributeRef>
+<attributeRef>1A5BB61B-5602-23EA-5E85-6906BF308081</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

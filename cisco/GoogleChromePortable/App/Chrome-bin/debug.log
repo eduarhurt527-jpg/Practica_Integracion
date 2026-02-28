@@ -1,0 +1,10 @@
+[0217/232727:ERROR:client_util.cc(393)] Failed to load Chrome DLL from 00F3F698
+[0217/232727:ERROR:client_util.cc(434)] Could not find exported function RelaunchChromeBrowserWithNewCommandLineIfNeeded
+[0217/233011:ERROR:client_util.cc(393)] Failed to load Chrome DLL from 00EAF874
+[0217/233011:ERROR:client_util.cc(434)] Could not find exported function RelaunchChromeBrowserWithNewCommandLineIfNeeded
+[0217/233027:ERROR:client_util.cc(393)] Failed to load Chrome DLL from 00EBF998
+[0217/233027:ERROR:client_util.cc(434)] Could not find exported function RelaunchChromeBrowserWithNewCommandLineIfNeeded
+[0217/233130:ERROR:client_util.cc(393)] Failed to load Chrome DLL from 0119FDD4
+[0217/233130:ERROR:client_util.cc(434)] Could not find exported function RelaunchChromeBrowserWithNewCommandLineIfNeeded
+[0217/233138:ERROR:client_util.cc(393)] Failed to load Chrome DLL from 00E0F870
+[0217/233138:ERROR:client_util.cc(434)] Could not find exported function RelaunchChromeBrowserWithNewCommandLineIfNeeded

@@ -1,0 +1,125 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="8F7D2D06-8443-C3E9-32FC-52CABDDBA132" name="ALQUILER">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-07-28 04:41:21 UTC</createdTime>
+<ownerDesignName>examen</ownerDesignName>
+<engineerTo>
+<item key="0713C4C1-2E26-303A-25DF-D30ED536FDD5" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="Int" id="42808FAF-46C6-C602-A2F9-C3FD64C0EC26">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-07-28 04:48:59 UTC</createdTime>
+<ownerDesignName>examen</ownerDesignName>
+<engineerTo>
+<item key="0713C4C1-2E26-303A-25DF-D30ED536FDD5" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Fec_alq" id="E4673198-EAAA-0813-2547-76005962C537">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-07-28 04:49:24 UTC</createdTime>
+<ownerDesignName>examen</ownerDesignName>
+<engineerTo>
+<item key="0713C4C1-2E26-303A-25DF-D30ED536FDD5" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Fec_ven" id="0DE0EFD7-7E48-3768-0981-1D8B01DE5C93">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-07-28 04:50:06 UTC</createdTime>
+<ownerDesignName>examen</ownerDesignName>
+<engineerTo>
+<item key="0713C4C1-2E26-303A-25DF-D30ED536FDD5" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT008</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="mon" id="6EBA59E8-87D6-87B1-01A9-5744EABFE2E4">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-07-28 04:51:01 UTC</createdTime>
+<ownerDesignName>examen</ownerDesignName>
+<engineerTo>
+<item key="0713C4C1-2E26-303A-25DF-D30ED536FDD5" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT026</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,2,2</ownDataTypeParameters>
+</Attribute>
+<Attribute name="est" id="B04C5DEE-3B4A-9915-A3DB-E96068D0A42F">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-07-28 04:51:28 UTC</createdTime>
+<ownerDesignName>examen</ownerDesignName>
+<engineerTo>
+<item key="0713C4C1-2E26-303A-25DF-D30ED536FDD5" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT049</logicalDatatype>
+<dataTypePrecision>9</dataTypePrecision>
+<ownDataTypeParameters>,9,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Id" id="285F081B-8047-8282-6479-EF81A27FBB7D">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-07-28 04:53:34 UTC</createdTime>
+<generatorID>1B2D008D-FDF9-A4AD-4780-0082AD7E1949</generatorID>
+<ownerDesignName>examen</ownerDesignName>
+<engineerTo>
+<item key="0713C4C1-2E26-303A-25DF-D30ED536FDD5" value="true"/>
+</engineerTo>
+<referedAttribute>54705E8C-24A3-AB54-A6B8-933530544FCD</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="cod" id="51D592F7-C732-815A-B2AD-50371BC78EF7">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-07-28 04:55:32 UTC</createdTime>
+<generatorID>12C5757B-EA30-0F52-43F5-91717178F9DF</generatorID>
+<ownerDesignName>examen</ownerDesignName>
+<engineerTo>
+<item key="0713C4C1-2E26-303A-25DF-D30ED536FDD5" value="true"/>
+</engineerTo>
+<referedAttribute>5D6A730F-9FF9-32F4-1A64-4916D0D6AB7E</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="62DD6B03-B546-3F81-CA61-34E9E05B7C4F" name="ALQUILER PK">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-07-28 04:49:22 UTC</createdTime>
+<ownerDesignName>examen</ownerDesignName>
+<engineerTo>
+<item key="0713C4C1-2E26-303A-25DF-D30ED536FDD5" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>42808FAF-46C6-C602-A2F9-C3FD64C0EC26</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

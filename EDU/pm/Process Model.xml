@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<ProcessModel class="oracle.dbtools.crest.model.design.process.ProcessModel" name="Process Model" id="ED345843-6971-74ED-7BF3-63A4FB4CDC9C">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-08-01 20:42:35 UTC</createdTime>
+<ownerDesignName>EDU</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</ProcessModel>

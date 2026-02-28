@@ -1,0 +1,84 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="04AF1937-3E0B-3756-C356-48970B194CEA" name="USUARIOS">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-07-28 04:41:07 UTC</createdTime>
+<ownerDesignName>examen</ownerDesignName>
+<engineerTo>
+<item key="0713C4C1-2E26-303A-25DF-D30ED536FDD5" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="Id" id="54705E8C-24A3-AB54-A6B8-933530544FCD">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-07-28 04:45:08 UTC</createdTime>
+<ownerDesignName>examen</ownerDesignName>
+<engineerTo>
+<item key="0713C4C1-2E26-303A-25DF-D30ED536FDD5" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nom" id="AD32CBF8-D80D-C000-3513-1CF5D6DF43C4">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-07-28 04:46:00 UTC</createdTime>
+<ownerDesignName>examen</ownerDesignName>
+<engineerTo>
+<item key="0713C4C1-2E26-303A-25DF-D30ED536FDD5" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Cor" id="B0A77E52-8CE2-4308-724C-D28466DC2740">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-07-28 04:46:39 UTC</createdTime>
+<ownerDesignName>examen</ownerDesignName>
+<engineerTo>
+<item key="0713C4C1-2E26-303A-25DF-D30ED536FDD5" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="Pais" id="BBD24FF2-0197-031A-B9E9-E201FF8EC421">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-07-28 04:48:08 UTC</createdTime>
+<ownerDesignName>examen</ownerDesignName>
+<engineerTo>
+<item key="0713C4C1-2E26-303A-25DF-D30ED536FDD5" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="2C35A578-A940-F071-7A49-E85407E48FAE" name="USUARIOS PK">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-07-28 04:45:31 UTC</createdTime>
+<ownerDesignName>examen</ownerDesignName>
+<engineerTo>
+<item key="0713C4C1-2E26-303A-25DF-D30ED536FDD5" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>54705E8C-24A3-AB54-A6B8-933530544FCD</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

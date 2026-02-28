@@ -1,0 +1,70 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="45148B2A-3887-A6D0-2AED-B2B497E1D4BD" name="ESTUDIANTE">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-08-01 22:45:53 UTC</createdTime>
+<generatorID>367D3798-9604-4920-5CA8-9AD2D6E16E80</generatorID>
+<ownerDesignName>EDU</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_matricula" id="817B0EF1-C21B-BCCA-2533-ED483EF2FF23">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-08-01 22:45:53 UTC</createdTime>
+<generatorID>E03E7BD1-B244-298C-3D5E-7F4D499CC63C</generatorID>
+<ownerDesignName>EDU</ownerDesignName>
+<use>0</use>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="NUI_est" id="3BA57111-2254-8339-1631-DCFB1AD1D9BE">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-08-01 22:45:53 UTC</createdTime>
+<generatorID>EE229D42-7089-38CF-AE15-34D0481B9175</generatorID>
+<ownerDesignName>EDU</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nom_est" id="67CF889E-7E73-ABE9-3F69-BDDA16361A54">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-08-01 22:45:53 UTC</createdTime>
+<generatorID>23657688-57EE-113E-91FA-FFE401009C0C</generatorID>
+<ownerDesignName>EDU</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ape|llido" id="8B1EB027-1BC0-D7D7-E66B-C5530D6BBB45">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-08-01 22:45:53 UTC</createdTime>
+<generatorID>180A43F5-1847-62F8-9372-A968303714E5</generatorID>
+<ownerDesignName>EDU</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>100 CHAR</dataTypeSize>
+<ownDataTypeParameters>100 CHAR,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="6141A42F-11FE-4D7F-57A9-333667D58475" name="ESTUDIANTE_PK">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-08-01 22:45:53 UTC</createdTime>
+<generatorID>072101E0-2EF7-2099-D827-AEB8D4421E12</generatorID>
+<ownerDesignName>EDU</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="817B0EF1-C21B-BCCA-2533-ED483EF2FF23"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Relation_26" directorySegmentName="seg_0" id="12C5757B-EA30-0F52-43F5-91717178F9DF">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-07-28 04:55:32 UTC</createdTime>
+<ownerDesignName>examen</ownerDesignName>
+<engineerTo>
+<item key="0713C4C1-2E26-303A-25DF-D30ED536FDD5" value="true"/>
+</engineerTo>
+<sourcePk>1EDD7037-4728-909F-0CB8-B50014CD86FE</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>D68079BD-C13F-F873-7005-344238BC1BAC</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>8F7D2D06-8443-C3E9-32FC-52CABDDBA132</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

@@ -1,0 +1,48 @@
+{
+   "checksum": "2ef26198d45b094caf166add47f968f1",
+   "roots": {
+      "bookmark_bar": {
+         "children": [ {
+            "date_added": "13145386866897008",
+            "id": "4",
+            "name": "Bing",
+            "type": "url",
+            "url": "http://go.microsoft.com/fwlink/p/?LinkId=255142"
+         }, {
+            "date_added": "13169745266100890",
+            "id": "5",
+            "name": "Portal de oferta educativa SENA :: Sofia Plus",
+            "type": "url",
+            "url": "http://oferta.senasofiaplus.edu.co/sofia-oferta/"
+         }, {
+            "date_added": "13411875841164540",
+            "id": "6",
+            "name": "Untitled Document",
+            "type": "url",
+            "url": "file:///C:/Users/Edu37/Documents/cisco/Simulador%20de%20Ensamble%20para%20PC'S/Index.html"
+         } ],
+         "date_added": "13169566914538022",
+         "date_modified": "13411875841164540",
+         "id": "1",
+         "name": "Barra de marcadores",
+         "type": "folder"
+      },
+      "other": {
+         "children": [  ],
+         "date_added": "13169566914538022",
+         "date_modified": "0",
+         "id": "2",
+         "name": "Otros marcadores",
+         "type": "folder"
+      },
+      "synced": {
+         "children": [  ],
+         "date_added": "13169566914538022",
+         "date_modified": "0",
+         "id": "3",
+         "name": "Marcadores del celular",
+         "type": "folder"
+      }
+   },
+   "version": 1
+}

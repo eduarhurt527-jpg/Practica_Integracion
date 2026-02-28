@@ -1,0 +1,90 @@
+{
+   "browser": {
+      "hung_plugin_detect_freq": 2000,
+      "last_known_google_url": "http://www.google.com.co/",
+      "last_prompted_google_url": "http://www.google.com.co/",
+      "last_redirect_origin": "",
+      "plugin_message_response_timeout": 30000
+   },
+   "local_state": {
+      "multiple_profile_prefs_version": 3
+   },
+   "ntp": {
+      "intro_display_count": 11,
+      "promo_locale": "es",
+      "promo_version": 7
+   },
+   "profile": {
+      "info_cache": {
+         "Default": {
+            "avatar_icon": "chrome://theme/IDR_PROFILE_AVATAR_0",
+            "background_apps": false,
+            "name": "Primer usuario",
+            "user_name": ""
+         }
+      },
+      "last_active_profiles": [ "Default" ],
+      "last_used": "Default"
+   },
+   "protocol_handler": {
+      "excluded_schemes": {
+         "afp": true,
+         "data": true,
+         "disk": true,
+         "disks": true,
+         "file": true,
+         "hcp": true,
+         "javascript": true,
+         "mailto": false,
+         "ms-help": true,
+         "news": false,
+         "nntp": true,
+         "shell": true,
+         "snews": false,
+         "vbscript": true,
+         "view-source": true,
+         "vnd": {
+            "ms": {
+               "radio": true
+            }
+         }
+      }
+   },
+   "safe_browsing": {
+      "client_key": "12c3zqIv7YffWkiOMpD34A==",
+      "wrapped_key": "AKEgNiuugv8fao8aV-WZUjzLzWSI-VO5dIsUl2IgEWUTdHEPjGyW6bF89e3cTjv_QbN7Z6U-eW4maja2ZmbWEwzJZsml-DHSjQ=="
+   },
+   "shutdown": {
+      "num_processes": 0,
+      "num_processes_slow": 0,
+      "type": 0
+   },
+   "uninstall_metrics": {
+      "installation_date2": "1525093314",
+      "launch_count": "331"
+   },
+   "user_experience_metrics": {
+      "session_id": 330,
+      "stability": {
+         "breakpad_registration_fail": 0,
+         "breakpad_registration_ok": 0,
+         "crash_count": 6,
+         "debugger_not_present": 330,
+         "debugger_present": 0,
+         "exited_cleanly": false,
+         "incomplete_session_end_count": 4,
+         "last_timestamp_sec": "1549904886",
+         "launch_count": 331,
+         "launch_time_sec": "1549890643",
+         "page_load_count": 0,
+         "renderer_crash_count": 0,
+         "renderer_hang_count": 0,
+         "session_end_completed": true,
+         "stats_buildtime": "1339024639",
+         "stats_version": "19.0.1084.56"
+      }
+   },
+   "was": {
+      "restarted": false
+   }
+}

@@ -1,0 +1,84 @@
+{
+   "checksum": "82cf4fd2a2ee18a30e1d424cf8607cc4",
+   "roots": {
+      "bookmark_bar": {
+         "children": [ {
+            "date_added": "13107359489360089",
+            "id": "4",
+            "name": "Portal de oferta educativa SENA :: Sofia Plus",
+            "type": "url",
+            "url": "http://oferta.senasofiaplus.edu.co/sofia-oferta/"
+         }, {
+            "date_added": "13107359742366786",
+            "id": "5",
+            "name": "Soporte Sena",
+            "type": "url",
+            "url": "http://gestionweb.sena.edu.co/websupport/wpsupport.aspx"
+         }, {
+            "date_added": "13107363751528345",
+            "id": "6",
+            "name": "ZonaCero (@zonacero) | Twitter",
+            "type": "url",
+            "url": "https://twitter.com/zonacero?lang=es"
+         }, {
+            "date_added": "13107381343587111",
+            "id": "7",
+            "name": "Inicio | Certificado Digital",
+            "type": "url",
+            "url": "http://certificados.sena.edu.co/"
+         }, {
+            "date_added": "13107475082567437",
+            "id": "8",
+            "name": "Registradur\u00EDa Nacional del Estado Civil",
+            "type": "url",
+            "url": "http://wsr.registraduria.gov.co/servicios/certificado.htm"
+         }, {
+            "date_added": "13108138030156002",
+            "id": "11",
+            "name": "C\u00F3mo comparar dos listas en Excel - Excel Total",
+            "type": "url",
+            "url": "https://exceltotal.com/como-comparar-dos-listas-en-excel/"
+         }, {
+            "date_added": "13115231302228911",
+            "id": "13",
+            "name": "TI",
+            "type": "url",
+            "url": "http://consultasrc.registraduria.gov.co:8080/ProyectoSCCRC/"
+         }, {
+            "date_added": "13145488846520941",
+            "id": "14",
+            "name": "CompromISO",
+            "type": "url",
+            "url": "http://compromiso.sena.edu.co/"
+         }, {
+            "date_added": "13147894857202038",
+            "id": "15",
+            "name": "RESULTADOS SABER TyT",
+            "type": "url",
+            "url": "ftp://ftp.sena.edu.co/DIRECCION_FORMACION_PROFESIONAL/Saber_TyT/Cargues/"
+         } ],
+         "date_added": "13107014756998769",
+         "date_modified": "13147894857202038",
+         "id": "1",
+         "name": "Barra de marcadores",
+         "type": "folder"
+      },
+      "other": {
+         "children": [  ],
+         "date_added": "13107014756998769",
+         "date_modified": "0",
+         "id": "2",
+         "name": "Otros marcadores",
+         "type": "folder"
+      },
+      "synced": {
+         "children": [  ],
+         "date_added": "13107014756998769",
+         "date_modified": "0",
+         "id": "3",
+         "name": "Marcadores del m\u00F3vil",
+         "type": "folder"
+      }
+   },
+   "version": 1
+}

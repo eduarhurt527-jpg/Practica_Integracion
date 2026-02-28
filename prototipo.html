@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CinePrototipo - Selección de Butacas</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background-color: #f0f2f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            padding: 20px;
+        }
+        .container {
+            background-color: #fff;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            width: 100%;
+            max-width: 600px;
+            margin-bottom: 20px;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .header h2 {
+            margin: 0;
+            color: #333;
+        }
+        .timer {
+            font-size: 1.5em;
+            font-weight: bold;
+            color: #d9534f;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .screen {
+            background-color: #333;
+            color: #fff;
+            text-align: center;
+            padding: 10px;
+            margin-bottom: 30px;
+            border-radius: 5px;
+        }
+        .seats-grid {
+            display: grid;
+            grid-template-columns: repeat(10, 1fr);
+            gap: 8px;
+            justify-items: center;
+            margin-bottom: 20px;
+        }
+        .seat {
+            width: 25px;
+            height: 25px;
+            border-radius: 5px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 0.7em;
+            font-weight: bold;
+            color: #fff;
+            cursor: pointer;
+            transition: background-color 0.2s ease;
+        }
+        .seat.occupied {
+            background-color: #888;
+            cursor: not-allowed;
+        }
+        .seat.available {
+            background-color: #28a745;
+        }
+        .seat.selected {
+            background-color: #007bff;
+        }
+        .legend {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+        .legend-item {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        .legend-color {
+            width: 15px;
+            height: 15px;
+            border-radius: 3px;
+        }
+        .summary {
+            background-color: #f9f9f9;
+            padding: 15px;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+            margin-bottom: 20px;
+        }
+        .summary p {
+            margin: 5px 0;
+        }
+        .button {
+            background-color: #007bff;
+            color: #fff;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 8px;
+            font-size: 1em;
+            font-weight: bold;
+            cursor: pointer;
+            width: 100%;
+            transition: background-color 0.2s ease;
+        }
+        .button:hover {
+            background-color: #0056b3;
+        }
+
+        /* Payment Screen */
+        .payment-options, .card-form {
+            margin-bottom: 20px;
+        }
+        .payment-options h3, .card-form h3 {
+            margin-top: 0;
+            color: #555;
+        }
+        .payment-method {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            margin-bottom: 10px;
+            cursor: pointer;
+        }
+        .payment-method.active {
+            border-color: #007bff;
+            background-color: #eaf5ff;
+        }
+        .payment-method img {
+            width: 30px;
+            height: auto;
+        }
+        .card-form .form-group {
+            margin-bottom: 15px;
+        }
+        .card-form label {
+            display: block;
+            margin-bottom: 5px;
+            color: #666;
+        }
+        .card-form input {
+            width: 95%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 1em;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="header">
+            <h2>Selección de Butacas</h2>
+        </div>
+        <div class="timer">Tiempo restante: 09:59</div>
+        <div class="screen">PANTALLA</div>
+        <div class="seats-grid">
+            <div class="seat occupied">A1</div>
+            <div class="seat available">A2</div>
+            <div class="seat available">A3</div>
+            <div class="seat selected">A4</div>
+            <div class="seat available">A5</div>
+            <div class="seat occupied">B1</div>
+            <div class="seat available">B2</div>
+            <div class="seat available">B3</div>
+            <div class="seat available">B4</div>
+            <div class="seat available">B5</div>
+        </div>
+        <div class="legend">
+            <div class="legend-item"><div class="legend-color" style="background-color:#888;"></div><span>Ocupada</span></div>
+            <div class="legend-item"><div class="legend-color" style="background-color:#28a745;"></div><span>Disponible</span></div>
+            <div class="legend-item"><div class="legend-color" style="background-color:#007bff;"></div><span>Seleccionada</span></div>
+        </div>
+        <div class="summary">
+            <p><strong>Película:</strong> Dune 2</p>
+            <p><strong>Cine:</strong> CineFuturo S.A.</p>
+            <p><strong>Horario:</strong> 7 PM</p>
+            <p><strong>Asientos:</strong> A4</p>
+        </div>
+        <button class="button">Continuar al pago</button>
+    </div>
+
+    <div class="container">
+        <div class="header">
+            <h2>Resumen y Pago</h2>
+        </div>
+        <div class="summary">
+            <p><strong>Película:</strong> Dune 2</p>
+            <p><strong>Cine:</strong> CineFuturo S.A.</p>
+            <p><strong>Horario:</strong> 7 PM</p>
+            <p><strong>Asientos:</strong> A4</p>
+            <hr>
+            <p><strong>Total a pagar:</strong> $12.50</p>
+        </div>
+        <div class="payment-options">
+            <h3>Métodos de Pago</h3>
+            <div class="payment-method active">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Visa_2021.svg/1200px-Visa_2021.svg.png" alt="Visa">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Mastercard-logo.svg" alt="Mastercard">
+                <span>Tarjeta de Crédito/Débito</span>
+            </div>
+            <div class="payment-method">
+                <img src="https://cdn-icons-png.flaticon.com/512/174/174861.png" alt="PayPal">
+                <span>PayPal</span>
+            </div>
+            <div class="payment-method">
+                <img src="https://cdn-icons-png.flaticon.com/512/6124/6124490.png" alt="Wallet">
+                <span>Pagar con puntos de fidelidad (400 puntos)</span>
+            </div>
+        </div>
+        <div class="card-form">
+            <h3>Detalles de la Tarjeta</h3>
+            <div class="form-group">
+                <label for="cardNumber">Número de Tarjeta</label>
+                <input type="text" id="cardNumber" placeholder="xxxx-xxxx-xxxx-xxxx">
+            </div>
+            <div class="form-group">
+                <label for="expDate">Fecha de Expiración</label>
+                <input type="text" id="expDate" placeholder="MM/AA">
+            </div>
+            <div class="form-group">
+                <label for="cvv">CVV</label>
+                <input type="text" id="cvv" placeholder="xxx">
+            </div>
+        </div>
+        <button class="button" style="background-color:#28a745;">Pagar ahora</button>
+    </div>
+
+</body>
+</html>

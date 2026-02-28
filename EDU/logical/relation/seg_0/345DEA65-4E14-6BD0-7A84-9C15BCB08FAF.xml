@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="DOCENTE_CURSO" directorySegmentName="seg_0" id="345DEA65-4E14-6BD0-7A84-9C15BCB08FAF">
+<createdBy>Edu37</createdBy>
+<createdTime>2025-08-01 22:41:52 UTC</createdTime>
+<ownerDesignName>EDU</ownerDesignName>
+<engineerTo>
+<item key="57EADAC9-8890-7939-A00C-9908DD79809A" value="true"/>
+</engineerTo>
+<sourcePk>30462696-D620-B9F2-9D4C-4F8C1ED52CE1</sourcePk>
+<identifying>true</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>B814FA51-8035-1A23-CE5C-49420AAF2A66</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>167F54FF-3DEA-9E16-F2B1-7BDB9D65E120</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

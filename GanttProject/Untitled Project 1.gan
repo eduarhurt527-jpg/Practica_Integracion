@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?><project name=" TechEdu " company="" webLink="http://" view-date="2025-09-01" view-index="0" gantt-divider-location="272" resource-divider-location="356" version="3.3.3316" locale="es_ES">
+    <description/>
+    <view zooming-state="default:2" id="gantt-chart">
+        <field id="tpd3" name="Nombre" width="154" order="0"/>
+        <field id="tpd4" name="Fecha de inicio" width="58" order="1"/>
+        <field id="tpd5" name="Fecha de fin" width="59" order="2"/>
+        <field id="tpd15" name="Notas" width="20" order="3"/>
+        <option id="filter.completedTasks" value="false"/>
+        <option id="filter.dueTodayTasks" value="false"/>
+        <option id="filter.overdueTasks" value="false"/>
+        <option id="filter.inProgressTodayTasks" value="false"/>
+        <timeline><![CDATA[1]]></timeline>
+    </view>
+    <view id="resource-table">
+        <field id="0" name="Nombre" width="238" order="0"/>
+        <field id="1" name="Función" width="114" order="1"/>
+    </view>
+    <!-- -->
+    <calendars>
+        <day-types>
+            <day-type id="0"/>
+            <day-type id="1"/>
+            <default-week id="1" name="default" sun="1" mon="0" tue="0" wed="0" thu="0" fri="0" sat="1"/>
+            <only-show-weekends value="false"/>
+            <overriden-day-types/>
+            <days/>
+        </day-types>
+    </calendars>
+    <tasks empty-milestones="true">
+        <taskproperties>
+            <taskproperty id="tpd0" name="type" type="default" valuetype="icon"/>
+            <taskproperty id="tpd1" name="priority" type="default" valuetype="icon"/>
+            <taskproperty id="tpd2" name="info" type="default" valuetype="icon"/>
+            <taskproperty id="tpd3" name="name" type="default" valuetype="text"/>
+            <taskproperty id="tpd4" name="begindate" type="default" valuetype="date"/>
+            <taskproperty id="tpd5" name="enddate" type="default" valuetype="date"/>
+            <taskproperty id="tpd6" name="duration" type="default" valuetype="int"/>
+            <taskproperty id="tpd7" name="completion" type="default" valuetype="int"/>
+            <taskproperty id="tpd8" name="coordinator" type="default" valuetype="text"/>
+            <taskproperty id="tpd9" name="predecessorsr" type="default" valuetype="text"/>
+        </taskproperties>
+        <task id="0" uid="db158f5ae3f44b91a7f745dcf52fe963" name="Inicio y planificación" meeting="true" start="2025-05-07" duration="0" complete="0" expand="true"/>
+        <task id="1" uid="43e43626b71a4a18b756402a9d506dd4" name="Reunión inicial con el cliente" meeting="true" start="2025-05-07" duration="0" complete="0" expand="true"/>
+        <task id="2" uid="d44c93972b664fe6bfac9f935917475f" name="Definición de alcance y objetivos" meeting="false" start="2025-05-06" duration="1" complete="0" expand="true">
+            <depend id="0" type="2" difference="0" hardness="Strong"/>
+            <depend id="1" type="2" difference="0" hardness="Strong"/>
+        </task>
+        <task id="4" uid="661fa711db9d42abb0bf8a69947f63b6" name="Identificación de requerimientos" meeting="false" start="2026-04-21" duration="10" complete="0" expand="true"/>
+        <task id="3" uid="09168845b5014b9598c91048a9b08612" name="Asignación de roles y cronograma" meeting="false" start="2026-05-01" duration="3" complete="0" expand="true"/>
+    </tasks>
+    <resources>
+        <resource id="0" name="Luiz Gonzales" function="Default:0" contacts="Luizgonza@gmail.com" phone="0987635267">
+            <rate name="standard" value="50"/>
+        </resource>
+        <resource id="1" name="computador" function="Default:0" contacts="" phone="">
+            <rate name="standard" value="500"/>
+        </resource>
+        <resource id="2" name="Carlos Dante" function="Default:1" contacts="carlosDa@gmail.com" phone="0987654587">
+            <rate name="standard" value="40"/>
+        </resource>
+        <resource id="3" name="Erika Velez" function="Default:0" contacts="Erik56@gmail.com" phone="0987564387"/>
+        <resource id="4" name="George Hurtado" function="Default:0" contacts="Georg35@gmail.com" phone="0987653486">
+            <rate name="standard" value="70"/>
+        </resource>
+        <resource id="5" name="Raul Vrean" function="Default:0" contacts="Raulger12@gmail.com" phone="0956435678">
+            <rate name="standard" value="100"/>
+        </resource>
+    </resources>
+    <allocations>
+        <allocation task-id="1" resource-id="0" function="Default:0" responsible="false" load="100.0"/>
+        <allocation task-id="1" resource-id="2" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="2" resource-id="2" function="Default:1" responsible="false" load="100.0"/>
+        <allocation task-id="3" resource-id="2" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="2" resource-id="3" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="4" resource-id="4" function="Default:0" responsible="true" load="70.0"/>
+        <allocation task-id="4" resource-id="5" function="Default:0" responsible="false" load="100.0"/>
+    </allocations>
+    <vacations/>
+    <previous/>
+    <roles roleset-name="Default"/>
+</project>

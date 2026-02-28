@@ -1,0 +1,322 @@
+{
+   "+eNia3684jHXBV3WOYKSo7tlx6gZvJne4CW+3ruNW/I=": {
+      "created": 1510765455.54642,
+      "dynamic_spki_hashes_expiry": 0.0,
+      "expiry": 1542301455.54642,
+      "include_subdomains": true,
+      "mode": "strict",
+      "preloaded_spki_hashes": [  ]
+   },
+   "0+NBY3xIXoqmO/VaXHW6Xq8xE/jWdwRwHTX7xDnLLLY=": {
+      "created": 1490387387.41705,
+      "dynamic_spki_hashes_expiry": 0.0,
+      "expiry": 1545842858.115444,
+      "include_subdomains": true,
+      "mode": "strict",
+      "preloaded_spki_hashes": [  ]
+   },
+   "3xsN8qrgLsfUvsCoLfiKknDbYY7W+6xnEvnTTHhUpRU=": {
+      "created": 1514306712.868192,
+      "dynamic_spki_hashes_expiry": 0.0,
+      "expiry": 1545842712.868192,
+      "include_subdomains": false,
+      "mode": "strict",
+      "preloaded_spki_hashes": [  ]
+   },
+   "4aPvk4Nl9jJQngJMi2mMZdBkgqhxO/I3S6dZ8izzRNo=": {
+      "created": 1520607889.406384,
+      "dynamic_spki_hashes_expiry": 0.0,
+      "expiry": 1536161306.060768,
+      "include_subdomains": false,
+      "mode": "strict",
+      "preloaded_spki_hashes": [  ]
+   },
+   "527PkslNJ5hZXvFN8wnZ9XoURjT5ddTDW+g1qaWZyQk=": {
+      "created": 1512130219.42408,
+      "dynamic_spki_hashes_expiry": 0.0,
+      "expiry": 1534950219.012276,
+      "include_subdomains": true,
+      "mode": "strict",
+      "preloaded_spki_hashes": [  ]
+   },
+   "76fvFJF+TEM4VtPAkQMeN9i1ZdCFU185EKXz793cSHY=": {
+      "created": 1501165552.617318,
+      "dynamic_spki_hashes_expiry": 0.0,
+      "expiry": 1532701552.617318,
+      "include_subdomains": true,
+      "mode": "strict",
+      "preloaded_spki_hashes": [  ]
+   },
+   "9jFJneXMVHTXLZTJwwlFuScHMcN/99brFSgqRKTizGw=": {
+      "created": 1486070137.888502,
+      "dynamic_spki_hashes_expiry": 0.0,
+      "expiry": 1531327458.31772,
+      "include_subdomains": false,
+      "mode": "strict",
+      "preloaded_spki_hashes": [  ]
+   },
+   "AVsuOZgBg0wdpKMoxm8zihjqET8kI4Xl8bCSMk28RsE=": {
+      "created": 1486064695.11436,
+      "dynamic_spki_hashes_expiry": 0.0,
+      "expiry": 1552138193.197172,
+      "include_subdomains": false,
+      "mode": "strict",
+      "preloaded_spki_hashes": [  ]
+   },
+   "BvjbPP2LHNrMhoZEnK1p2At9F3/TGCx8juQCJZ0tHIs=": {
+      "created": 1520437866.415276,
+      "dynamic_spki_hashes_expiry": 0.0,
+      "expiry": 1539553450.895728,
+      "include_subdomains": false,
+      "mode": "strict",
+      "preloaded_spki_hashes": [  ]
+   },
+   "C6hhjoa/UfPQDtK7OhzQayqV5YYV+Gd1zl/FgGIO4iI=": {
+      "created": 1485952956.275888,
+      "dynamic_spki_hashes_expiry": 0.0,
+      "expiry": 1556197131.701336,
+      "include_subdomains": false,
+      "mode": "strict",
+      "preloaded_spki_hashes": [  ]
+   },
+   "D0BW2hoy2RRjWWDvPgW7xCDsfip0ZHUjP5Pz8YbCyJg=": {
+      "created": 1501165519.513318,
+      "dynamic_spki_hashes_expiry": 0.0,
+      "expiry": 1552138184.610668,
+      "include_subdomains": true,
+      "mode": "strict",
+      "preloaded_spki_hashes": [  ]
+   },
+   "E10e7Gwg5+phsYD4E8qNYFsQySXnIHPAfo4zloUPESc=": {
+      "created": 1512482309.628456,
+      "dynamic_spki_hashes_expiry": 0.0,
+      "expiry": 1537337246.23472,
+      "include_subdomains": true,
+      "mode": "strict",
+      "preloaded_spki_hashes": [  ]
+   },
+   "HGgWuImG7OKoFG+SVLyzGa2Q/Pc92nvPSMCzgHENRl0=": {
+      "created": 1520026120.787896,
+      "dynamic_spki_hashes_expiry": 0.0,
+      "expiry": 1551562120.916896,
+      "include_subdomains": false,
+      "mode": "strict",
+      "preloaded_spki_hashes": [  ]
+   },
+   "HS0xQK8RrrSZ/KdSgKIC7bLU+xijlimr9JuWvTPbfkE=": {
+      "created": 1517431813.117118,
+      "dynamic_spki_hashes_expiry": 0.0,
+      "expiry": 1551562121.026896,
+      "include_subdomains": false,
+      "mode": "strict",
+      "preloaded_spki_hashes": [  ]
+   },
+   "I/1WWzGC3ORCzIiApYPQWeHZLoi50Q2mdlTs65nBysI=": {
+      "created": 1499974301.766124,
+      "dynamic_spki_hashes_expiry": 0.0,
+      "expiry": 1556023909.37689,
+      "include_subdomains": false,
+      "mode": "strict",
+      "preloaded_spki_hashes": [  ]
+   },
+   "I6ssepdHC4oAaD2TjMN2TeYgqr15VUC/XTesTtQS3Dk=": {
+      "created": 1488385723.614196,
+      "dynamic_spki_hashes_expiry": 0.0,
+      "expiry": 1539444495.561508,
+      "include_subdomains": true,
+      "mode": "strict",
+      "preloaded_spki_hashes": [  ]
+   },
+   "IGxJsKnm9bTwjqM4plYc6PF2BMj9I0uLsPhBc79/jgE=": {
+      "created": 1489761846.8676,
+      "dynamic_spki_hashes_expiry": 0.0,
+      "expiry": 1545842898.145846,
+      "include_subdomains": true,
+      "mode": "strict",
+      "preloaded_spki_hashes": [  ]
+   },
+   "KLIp/f/96sxnniXP25gHAoVFnf+O/fJDrn40jLROi5Y=": {
+      "created": 1520607870.709384,
+      "dynamic_spki_hashes_expiry": 0.0,
+      "expiry": 1538583260.189596,
+      "include_subdomains": false,
+      "mode": "strict",
+      "preloaded_spki_hashes": [  ]
+   },
+   "KzsrZmjhEWhZ6yeSmV1DVyViwgej2GBVGdlvfSmwCi4=": {
+      "created": 1524001229.648488,
+      "dynamic_spki_hashes_expiry": 0.0,
+      "expiry": 1539553377.724192,
+      "include_subdomains": false,
+      "mode": "strict",
+      "preloaded_spki_hashes": [  ]
+   },
+   "KzywEn9dmum0sAONf6AV8UidKOIEgejKVml5B4gJ7EI=": {
+      "created": 1489761831.8976,
+      "dynamic_spki_hashes_expiry": 0.0,
+      "expiry": 1548882670.006168,
+      "include_subdomains": false,
+      "mode": "strict",
+      "preloaded_spki_hashes": [  ]
+   },
+   "NRbo+SJrMiydIRb8dNqQFXJu7cvIkr1nN8dDkqo4V0g=": {
+      "created": 1514306714.778192,
+      "dynamic_spki_hashes_expiry": 0.0,
+      "expiry": 1552138113.6395,
+      "include_subdomains": true,
+      "mode": "strict",
+      "preloaded_spki_hashes": [  ]
+   },
+   "NYADXKwtySGRA6XNs2RGYE89mXc9sRev741L2Vxjh7U=": {
+      "created": 1524231268.989572,
+      "dynamic_spki_hashes_expiry": 0.0,
+      "expiry": 1556370372.95858,
+      "include_subdomains": false,
+      "mode": "strict",
+      "preloaded_spki_hashes": [  ]
+   },
+   "P29p+rBxFAgc1Enl8bbdXcoavCy5hCG6aa35FEsk5iE=": {
+      "created": 1522762002.89339,
+      "dynamic_spki_hashes_expiry": 0.0,
+      "expiry": 1554298008.789784,
+      "include_subdomains": false,
+      "mode": "strict",
+      "preloaded_spki_hashes": [  ]
+   },
+   "PKqosHGXLFTwexcsjC+UXTkKV3GWWHwtzKz/ULb9ssM=": {
+      "created": 1486064696.03036,
+      "dynamic_spki_hashes_expiry": 0.0,
+      "expiry": 1552138187.989668,
+      "include_subdomains": false,
+      "mode": "strict",
+      "preloaded_spki_hashes": [  ]
+   },
+   "RPRQRDw/zZJuzg12b8bWiveUOKUDIRRc1xUk07tLkGE=": {
+      "created": 1505335538.045332,
+      "dynamic_spki_hashes_expiry": 0.0,
+      "expiry": 1536871538.045332,
+      "include_subdomains": true,
+      "mode": "strict",
+      "preloaded_spki_hashes": [  ]
+   },
+   "UC8KSSoxALrqlAJ4GA/7FO3WXVKBL6nRFgmbn2hJGnU=": {
+      "created": 1517345290.507794,
+      "dynamic_spki_hashes_expiry": 0.0,
+      "expiry": 1548881303.836808,
+      "include_subdomains": false,
+      "mode": "strict",
+      "preloaded_spki_hashes": [  ]
+   },
+   "V9IjE1gfY7+ZCYA++5mb8qnJmUWqn5+21kBHzD2kkJA=": {
+      "created": 1488385704.148196,
+      "dynamic_spki_hashes_expiry": 0.0,
+      "expiry": 1550611571.76462,
+      "include_subdomains": true,
+      "mode": "strict",
+      "preloaded_spki_hashes": [  ]
+   },
+   "WJ06kC+mtVVppqQ+mbNs6vm2lXPq+ODgdnVJFehlFdE=": {
+      "created": 1514306714.505192,
+      "dynamic_spki_hashes_expiry": 0.0,
+      "expiry": 1545842850.902544,
+      "include_subdomains": false,
+      "mode": "strict",
+      "preloaded_spki_hashes": [  ]
+   },
+   "X7ie/kt6BVADp57bUkiFwEcmku5R/hEUZX+7KnOdRMc=": {
+      "created": 1486064694.08436,
+      "dynamic_spki_hashes_expiry": 0.0,
+      "expiry": 1536326980.897668,
+      "include_subdomains": true,
+      "mode": "strict",
+      "preloaded_spki_hashes": [  ]
+   },
+   "XOQLzqdQxNgMj/4MVc4Rpg9bCVZob5H6tbzVJkKXVZA=": {
+      "created": 1485952956.560888,
+      "dynamic_spki_hashes_expiry": 0.0,
+      "expiry": 1556197072.892664,
+      "include_subdomains": false,
+      "mode": "strict",
+      "preloaded_spki_hashes": [  ]
+   },
+   "ZhTAYatcO3A0ck9TS6ga4jUW5TsqOJzG/SPk+6DhZKg=": {
+      "created": 1517345297.244794,
+      "dynamic_spki_hashes_expiry": 0.0,
+      "expiry": 1548881299.982392,
+      "include_subdomains": false,
+      "mode": "strict",
+      "preloaded_spki_hashes": [  ]
+   },
+   "cffsz6loLeF0tx694cgtiVD7yvER4S1nJ8B36ZQHdGs=": {
+      "created": 1488385678.631196,
+      "dynamic_spki_hashes_expiry": 0.0,
+      "expiry": 1543669142.555534,
+      "include_subdomains": true,
+      "mode": "strict",
+      "preloaded_spki_hashes": [  ]
+   },
+   "hKJIbTEvPdjNZAYk18lyx87NZOHNDEmp/4jHm/1jIng=": {
+      "created": 1500066748.104584,
+      "dynamic_spki_hashes_expiry": 0.0,
+      "expiry": 1531602748.104584,
+      "include_subdomains": true,
+      "mode": "strict",
+      "preloaded_spki_hashes": [  ]
+   },
+   "hhrN3s4lPruixeKfm+t9Cj4mvVufZjF+VaVLWuHss5o=": {
+      "created": 1519166330.182136,
+      "dynamic_spki_hashes_expiry": 0.0,
+      "expiry": 1551562124.613896,
+      "include_subdomains": false,
+      "mode": "strict",
+      "preloaded_spki_hashes": [  ]
+   },
+   "iss9tDdodJm3Hcwjry4cIT/TYKjO1O/kY/4EoSae06Y=": {
+      "created": 1490125444.461208,
+      "dynamic_spki_hashes_expiry": 0.0,
+      "expiry": 1550698284.641884,
+      "include_subdomains": false,
+      "mode": "strict",
+      "preloaded_spki_hashes": [  ]
+   },
+   "kYxWDeIDVgesBS02XkmPRTIpB0nkimBvKZESXctn8eA=": {
+      "created": 1486998714.647516,
+      "dynamic_spki_hashes_expiry": 0.0,
+      "expiry": 1544018313.630416,
+      "include_subdomains": false,
+      "mode": "pinning-only",
+      "preloaded_spki_hashes": [ "sha1/4n972HfV354KP560yw4uqe/baXc=", "sha1/IvGeLsbqzPxdI0b0wuj2xVTdXgc=", "sha1/QMVAHW+MuvCLAO3vse6H0AWzuc0=", "sha1/AbkhxY0L343gKf+cki7NVWp+ozk=", "sha1/SOZo+SvSspXXR9gjIBBPM5iQn9Q=" ]
+   },
+   "oVojSjhlteHDi7+mfB9rJ4yyRoKAGbDRk3lAVedxr8Y=": {
+      "created": 1514306709.339192,
+      "dynamic_spki_hashes_expiry": 0.0,
+      "expiry": 1552138193.305448,
+      "include_subdomains": false,
+      "mode": "strict",
+      "preloaded_spki_hashes": [  ]
+   },
+   "oWnHFN3CGy5rIqg+ID7YCQLqz6+7tMstxw16veuHGpo=": {
+      "created": 1520602113.0275,
+      "dynamic_spki_hashes_expiry": 0.0,
+      "expiry": 1552138113.0275,
+      "include_subdomains": false,
+      "mode": "strict",
+      "preloaded_spki_hashes": [  ]
+   },
+   "tS+KUyiEZDtiN4t1PtKC54D8Z2bgc0KMCE+InXyBuz8=": {
+      "created": 1508941204.957956,
+      "dynamic_spki_hashes_expiry": 0.0,
+      "expiry": 1540477215.491956,
+      "include_subdomains": true,
+      "mode": "pinning-only",
+      "preloaded_spki_hashes": [ "sha1/4n972HfV354KP560yw4uqe/baXc=", "sha1/IvGeLsbqzPxdI0b0wuj2xVTdXgc=", "sha1/QMVAHW+MuvCLAO3vse6H0AWzuc0=", "sha1/AbkhxY0L343gKf+cki7NVWp+ozk=", "sha1/SOZo+SvSspXXR9gjIBBPM5iQn9Q=" ]
+   },
+   "xXoEO7Qv1c1iwS6hfs6KZSr75uJ6YTjpQ3V/BEMPUXA=": {
+      "created": 1517345297.244794,
+      "dynamic_spki_hashes_expiry": 0.0,
+      "expiry": 1548881300.095392,
+      "include_subdomains": false,
+      "mode": "strict",
+      "preloaded_spki_hashes": [  ]
+   }
+}

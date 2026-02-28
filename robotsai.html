@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Robot Run 2D - 2 Jugadores</title>
+  <style>
+    body { margin:0; overflow:hidden; background:#000; }
+    canvas { display:block; margin:0 auto; background:#1e90ff; }
+  </style>
+</head>
+<body>
+<canvas id="game"></canvas>
+<script>
+const canvas = document.getElementById("game");
+const ctx = canvas.getContext("2d");
+canvas.width = 800;
+canvas.height = 400;
+
+let keys = {};
+document.addEventListener("keydown", e => keys[e.code] = true);
+document.addEventListener("keyup", e => keys[e.code] = false);
+
+// Cargar imágenes locales
+const bgImg = new Image();  bgImg.src = "fondo.png";
+const robot1Img = new Image(); robot1Img.src = "robot1.png";
+const robot2Img = new Image(); robot2Img.src = "robot2.png";
+const nutImg = new Image(); nutImg.src = "tuerca.png";
+const obsImg = new Image(); obsImg.src = "obstaculo.png";
+
+// Clase Robot
+class Robot {
+  constructor(x,img,upKey){
+    this.x=x; this.y=300; this.w=50; this.h=50;
+    this.img=img;
+    this.velY=0;
+    this.upKey=upKey;
+  }
+  update(){
+    if(keys[this.upKey] && this.y>=300){
+      this.velY=-12;
+    }
+    this.y+=this.velY;
+    this.velY+=0.6;
+    if(this.y>300){ this.y=300; this.velY=0; }
+  }
+  draw(){
+    ctx.drawImage(this.img,this.x,this.y,this.w,this.h);
+  }
+}
+
+// Tuerca
+class Nut {
+  constructor(){ this.x=canvas.width; this.y=300; this.w=30; this.h=30; }
+  update(){ this.x-=5; }
+  draw(){ ctx.drawImage(nutImg,this.x,this.y,this.w,this.h); }
+}
+
+// Obstáculo
+class Obstacle {
+  constructor(){ this.x=canvas.width; this.y=320; this.w=40; this.h=40; }
+  update(){ this.x-=6; }
+  draw(){ ctx.drawImage(obsImg,this.x,this.y,this.w,this.h); }
+}
+
+let robots=[
+  new Robot(100,robot1Img,"KeyW"),     // Jugador 1 (tecla W)
+  new Robot(200,robot2Img,"ArrowUp")   // Jugador 2 (flecha ↑)
+];
+let nuts=[new Nut()];
+let obstacles=[new Obstacle()];
+let frame=0, score1=0, score2=0;
+
+function update(){
+  // Fondo
+  ctx.drawImage(bgImg,0,0,canvas.width,canvas.height);
+
+  // Suelo
+  ctx.fillStyle="green";
+  ctx.fillRect(0,340,canvas.width,60);
+
+  robots.forEach(r=>{ r.update(); r.draw(); });
+
+  frame++;
+  if(frame%120===0) nuts.push(new Nut());
+  if(frame%180===0) obstacles.push(new Obstacle());
+
+  for(let i=0;i<nuts.length;i++){
+    let n=nuts[i];
+    n.update(); n.draw();
+    robots.forEach((r,idx)=>{
+      if(r.x< n.x+n.w && r.x+r.w>n.x && r.y< n.y+n.h && r.y+r.h>n.y){
+        if(idx==0) score1++; else score2++;
+        nuts.splice(i,1); i--;
+      }
+    });
+  }
+
+  for(let i=0;i<obstacles.length;i++){
+    let o=obstacles[i];
+    o.update(); o.draw();
+    robots.forEach(r=>{
+      if(r.x< o.x+o.w && r.x+r.w>o.x && r.y< o.y+o.h && r.y+r.h>o.y){
+        alert("¡Choque! Reinicia la página.");
+        document.location.reload();
+      }
+    });
+  }
+
+  ctx.fillStyle="white";
+  ctx.font="20px Arial";
+  ctx.fillText("Jugador 1: "+score1,20,30);
+  ctx.fillText("Jugador 2: "+score2,620,30);
+
+  requestAnimationFrame(update);
+}
+
+// Esperar que se cargue todo antes de empezar
+window.onload = () => { update(); };
+</script>
+</body>
+</html>
